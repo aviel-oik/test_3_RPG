@@ -31,7 +31,6 @@ class Game:
 
     @classmethod
     def roll_dice(cls, sides):
-        value = random.randint(0,6)
-        return value
+        return random.randint(0,sides)
 
 
